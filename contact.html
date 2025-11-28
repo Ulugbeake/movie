@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CineVerse bilan bog‘lanish formasi va aloqa ma’lumotlari.">
+    <meta property="og:title" content="CineVerse Contact">
+    <meta property="og:description" content="Savollaringiz bormi? Biz bilan bog‘laning.">
+    <title>CineVerse | Aloqa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9Q7cR9p3G9V6VQb1zlrwZ4MiXo0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body data-page="contact">
+    <header class="primary-header glass-panel">
+        <div class="brand">
+            <a href="index.html" class="logo">CineVerse</a>
+            <button class="nav-toggle" aria-label="Menyuni ochish">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="primary-nav" aria-label="Asosiy menyu">
+            <a href="index.html">Bosh sahifa</a>
+            <a href="movies.html">Kinolar</a>
+            <a href="about.html">Biz haqimizda</a>
+            <a href="contact.html" class="active">Aloqa</a>
+            <a href="register.html" class="cta-link">Ro‘yxatdan o‘tish</a>
+        </nav>
+        <div class="header-cta">
+            <button class="icon-btn" type="button" data-search-open aria-label="Kino qidirish">
+                <i class="fas fa-search"></i>
+                <span>Qidiruv</span>
+            </button>
+            <span class="watchlist-chip" aria-live="polite">Watchlist: <b data-watchlist-count>0</b></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero glass-panel">
+            <div class="contact-copy">
+                <p class="eyebrow">Bizga yozing</p>
+                <h1>Aloqa markazi</h1>
+                <p>CineVerse jamoasi jangari, fantastik, komediya yoki serial loyihalariga oid savollaringizni 24/7
+                    qabul qiladi. Katta bazaga qo‘shimcha kino kerakmi? Premyera vaqtini qo‘shmoqchimisiz? Biz doimo
+                    aloqadamiz.</p>
+                <div class="contact-facts">
+                    <article>
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <p>Online vaqt</p>
+                            <strong>09:00 – 23:00</strong>
+                        </div>
+                    </article>
+                    <article>
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <p>Discord & Telegram</p>
+                            <strong>@cineverse-support</strong>
+                        </div>
+                    </article>
+                    <article>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <p>Ofislar</p>
+                            <strong>Toshkent • Berlin</strong>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="contact-card">
+                <p class="eyebrow">Forma</p>
+                <h2>Biz bilan bog‘laning</h2>
+                <form id="contactForm" novalidate>
+                    <label for="contactName">Ismingiz</label>
+                    <input type="text" id="contactName" name="name" placeholder="Masalan, Dilshod" required>
+
+                    <label for="contactEmail">Email</label>
+                    <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+
+                    <label for="contactSubject">Mavzu</label>
+                    <input type="text" id="contactSubject" name="subject" placeholder="Qisqacha mavzu" required>
+
+                    <label for="contactMessage">Xabar</label>
+                    <textarea id="contactMessage" name="message" placeholder="Savol yoki g‘oyangizni yozing" required></textarea>
+
+                    <div class="form-status" id="contactStatus" aria-live="polite" hidden></div>
+                    <button class="btn primary" type="submit">Yuborish</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact-extra glass-panel">
+            <div class="contact-map">
+                <iframe title="CineVerse HQ" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.121427027104!2d69.2401!3d41.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b2950e8ce51%3A0x2b0749b0bf5a1fd3!2sTashkent!5e0!3m2!1suz!2s!4v0000000000000"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="contact-times">
+                <p class="eyebrow">Premyera paytlari</p>
+                <h3>Shu haftadagi top soatlar</h3>
+                <ul>
+                    <li><strong>Neon Chronicles</strong> — 21:30 (Payshanba)</li>
+                    <li><strong>Stardust Rebellion</strong> — 19:00 (Juma)</li>
+                    <li><strong>Quantum Horizon</strong> — 20:15 (Shanba)</li>
+                    <li><strong>Terraformers Seriali</strong> — 22:00 (Yakshanba)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer glass-panel">
+        <div class="footer-grid">
+            <div>
+                <h3>CineVerse</h3>
+                <p>Biz bilan bog‘lanish uchun formani to‘ldiring yoki hello@cineverse.uz manziliga yozing.</p>
+            </div>
+            <div>
+                <h4>Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copy">© <span data-year></span> CineVerse.</p>
+    </footer>
+
+    <div class="global-search" id="globalSearch" aria-hidden="true">
+        <div class="global-search__panel glass-panel">
+            <button class="icon-btn ghost close" id="globalSearchClose" aria-label="Qidiruvni yopish">
+                <i class="fas fa-times"></i>
+            </button>
+            <p class="eyebrow">Tezkor qidiruv</p>
+            <h2>Istalgan kinoni toping</h2>
+            <p class="muted">Sarlavha, janr, kategoriya yoki rejissor bo‘yicha qidiring.</p>
+            <div class="search-input">
+                <i class="fas fa-search"></i>
+                <input type="search" id="globalSearchInput"
+                    placeholder="Masalan, Neon Chronicles, komediya, serial..." aria-label="Global kino qidiruvi">
+            </div>
+            <div class="search-tags" id="globalSearchTags"></div>
+            <ul class="search-results" id="globalSearchResults" role="listbox"></ul>
+        </div>
+    </div>
+
+    <script src="movies-data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
+

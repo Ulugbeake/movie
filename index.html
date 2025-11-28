@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CineVerse — yangi va mashhur kinolarni tomosha qilish uchun zamonaviy platforma.">
+    <meta property="og:title" content="CineVerse - Yangi kinolar va treylerlar">
+    <meta property="og:description" content="500 ta kino bazasi, tafsilotlar, watchlist va ko‘plab qulayliklar.">
+    <title>CineVerse | Bosh sahifa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9Q7cR9p3G9V6VQb1zlrwZ4MiXo0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="home">
+    <header class="primary-header glass-panel">
+        <div class="brand">
+            <a href="index.html" class="logo">CineVerse</a>
+            <button class="nav-toggle" aria-label="Menyuni ochish">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="primary-nav" aria-label="Asosiy menyu">
+            <a href="index.html" class="active">Bosh sahifa</a>
+            <a href="movies.html">Kinolar</a>
+            <a href="about.html">Biz haqimizda</a>
+            <a href="contact.html">Aloqa</a>
+            <a href="register.html" class="cta-link">Ro‘yxatdan o‘tish</a>
+        </nav>
+        <div class="header-cta">
+            <button class="icon-btn" type="button" data-search-open aria-label="Kino qidirish">
+                <i class="fas fa-search"></i>
+                <span>Qidiruv</span>
+            </button>
+            <span class="watchlist-chip" aria-live="polite">Watchlist: <b data-watchlist-count>0</b></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero glass-panel">
+            <div class="hero-text">
+                <p class="eyebrow">Stream • O‘rgan • Baham ko‘r</p>
+                <h1>CineVerse 4K Edition</h1>
+                <p>500+ kino, serial va mini-seriallar uchun futuristik UI. Real-vaqt qidiruv, watchlist sinxronizatsiyasi
+                    va premieraga tayyor treylerlar.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="movies.html">Kinolarni ko‘rish</a>
+                    <a class="btn ghost" href="#new-releases">Yangi qo‘shimchalar</a>
+                </div>
+                <div class="hero-metrics">
+                    <article>
+                        <strong><span data-total-movies>500</span>+</strong>
+                        <span>Kino va serial</span>
+                    </article>
+                    <article>
+                        <strong>4K</strong>
+                        <span>Posterlar</span>
+                    </article>
+                    <article>
+                        <strong>Live</strong>
+                        <span>Watchlist</span>
+                    </article>
+                </div>
+            </div>
+            <div class="hero-media">
+                <div class="hero-stack">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=90"
+                        alt="Kino sahna 1" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=90"
+                        alt="Kino sahna 2" loading="lazy">
+                </div>
+                <div class="hero-card">
+                    <p class="eyebrow">Trend</p>
+                    <h3>Stardust Rebellion</h3>
+                    <p>⭐ 8.9 • Space Opera</p>
+                    <a href="movie.html?id=3" class="btn ghost">Tafsilot</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section highlights glass-panel" id="new-releases">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">Yangi kelganlar</p>
+                    <h2>So‘nggi qo‘shimcha kinolar</h2>
+                </div>
+                <a href="movies.html" class="link">Hammasini ko‘rish</a>
+            </div>
+            <div class="movie-row" id="newMovies"></div>
+        </section>
+
+        <section class="section highlights glass-panel">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">Trenddagi kinolar</p>
+                    <h2>Mashhurlari</h2>
+                </div>
+                <div class="toggle-group">
+                    <button class="chip active" data-highlight="popular">Kinolar</button>
+                    <button class="chip" data-highlight="series">Seriallar</button>
+                </div>
+            </div>
+            <div class="movie-row" id="popularMovies"></div>
+        </section>
+
+        <section class="section features glass-panel">
+            <div class="feature">
+                <i class="fas fa-wand-magic-sparkles"></i>
+                <h3>Instant qidiruv</h3>
+                <p>Har bir sahifada global modal qidiruv, janr va rejissor bo‘yicha filtr.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-cloud"></i>
+                <h3>Watchlist sinxronizatsiya</h3>
+                <p>Sevimli kinolaringiz localStorage’da saqlanadi, tez orada cloud rejim.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-fire"></i>
+                <h3>4K posterlar</h3>
+                <p>Har bir kino uchun 600x900 poster, premium atmosferani uzoqdan ham sezdiradi.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer glass-panel">
+        <div class="footer-grid">
+            <div>
+                <h3>CineVerse</h3>
+                <p>Sevimli filmlaringizni toping, watchlist yarating va do‘stlaringiz bilan baham ko‘ring.</p>
+            </div>
+            <div>
+                <h4>Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Aloqa</h4>
+                <p>Email: hello@cineverse.uz</p>
+                <div class="socials">
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copy">© <span data-year></span> CineVerse. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <div class="global-search" id="globalSearch" aria-hidden="true">
+        <div class="global-search__panel glass-panel">
+            <button class="icon-btn ghost close" id="globalSearchClose" aria-label="Qidiruvni yopish">
+                <i class="fas fa-times"></i>
+            </button>
+            <p class="eyebrow">Tezkor qidiruv</p>
+            <h2>Istalgan kinoni toping</h2>
+            <p class="muted">Sarlavha, janr, kategoriya yoki rejissor bo‘yicha qidiring.</p>
+            <div class="search-input">
+                <i class="fas fa-search"></i>
+                <input type="search" id="globalSearchInput"
+                    placeholder="Masalan, Neon Chronicles, komediya, serial..." aria-label="Global kino qidiruvi">
+            </div>
+            <div class="search-tags" id="globalSearchTags"></div>
+            <ul class="search-results" id="globalSearchResults" role="listbox"></ul>
+        </div>
+    </div>
+
+    <script src="movies-data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CineVerse ro‘yxatdan o‘tish formasi, watchlist uchun profil yarating.">
+    <meta property="og:title" content="CineVerse Register">
+    <meta property="og:description" content="Watchlist va shaxsiy tavsiyalar uchun hisob oching.">
+    <title>CineVerse | Ro‘yxatdan o‘tish</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9Q7cR9p3G9V6VQb1zlrwZ4MiXo0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body data-page="register">
+    <header class="primary-header glass-panel">
+        <div class="brand">
+            <a href="index.html" class="logo">CineVerse</a>
+            <button class="nav-toggle" aria-label="Menyuni ochish">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="primary-nav" aria-label="Asosiy menyu">
+            <a href="index.html">Bosh sahifa</a>
+            <a href="movies.html">Kinolar</a>
+            <a href="about.html">Biz haqimizda</a>
+            <a href="contact.html">Aloqa</a>
+            <a href="register.html" class="cta-link active">Ro‘yxatdan o‘tish</a>
+        </nav>
+        <div class="header-cta">
+            <button class="icon-btn" type="button" data-search-open aria-label="Kino qidirish">
+                <i class="fas fa-search"></i>
+                <span>Qidiruv</span>
+            </button>
+            <span class="watchlist-chip" aria-live="polite">Watchlist: <b data-watchlist-count>0</b></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="register-hero glass-panel">
+            <div class="register-copy">
+                <p class="eyebrow">CineVerse Club</p>
+                <h1>Premium kino jamiyatiga qo‘shiling</h1>
+                <p>Real-vaqt qidiruv, watchlist sinxronizatsiyasi, serial va film premyeralari haqida push
+                    ogohlantirishlar. Dizaynni ko‘riboq ro‘yxatdan o‘tgingiz keladi!</p>
+                <ul class="benefits-list">
+                    <li><i class="fas fa-bolt"></i> Bir marta bosish bilan watchlist yangilanishi</li>
+                    <li><i class="fas fa-star"></i> Serial va kinolar uchun shaxsiy tavsiyalar</li>
+                    <li><i class="fas fa-bell"></i> Premyera oynalari va seans paytlarini qo‘shish</li>
+                </ul>
+            </div>
+            <div class="register-card">
+                <p class="eyebrow">Profil formasi</p>
+                <h2>Ro‘yxatdan o‘ting</h2>
+                <form id="registerForm" novalidate>
+                    <label for="regName">Ism</label>
+                    <input type="text" id="regName" name="name" placeholder="Masalan, Laylo" required>
+
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" name="email" placeholder="you@example.com" required>
+
+                    <label for="regPassword">Parol</label>
+                    <input type="password" id="regPassword" name="password" placeholder="Kamida 8 ta belgi" required>
+
+                    <label for="regConfirm">Parolni tasdiqlang</label>
+                    <input type="password" id="regConfirm" name="confirm" placeholder="Parolni qayta kiriting" required>
+
+                    <div class="form-status" id="registerStatus" aria-live="polite" hidden></div>
+                    <button class="btn primary" type="submit">Ro‘yxatdan o‘tish</button>
+                </form>
+                <p class="muted tiny">Ma’lumotlar brauzeringizdagi localStorage’da shifrlangan holda saqlanadi.</p>
+            </div>
+        </section>
+
+        <section class="register-benefits glass-panel">
+            <div>
+                <p class="eyebrow">Nega aynan CineVerse?</p>
+                <h2>Zamonaviy dizayn + cheksiz kontent</h2>
+            </div>
+            <div class="benefit-grid">
+                <article>
+                    <h3>Serial va kinolar</h3>
+                    <p>Jangari, fantastik, komediya, qo‘rqinchli, anime va seriallar — hammasi bitta bazada.</p>
+                </article>
+                <article>
+                    <h3>Premium UI</h3>
+                    <p>Glassmorphism, neon gradientlar va 4K posterlar ro‘yxatdan o‘tishga chorlaydi.</p>
+                </article>
+                <article>
+                    <h3>Payt qo‘shish</h3>
+                    <p>Form orqali sevimli premyerangiz sanasini yozib, eslatma sifatida saqlab qo‘ying.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer glass-panel">
+        <div class="footer-grid">
+            <div>
+                <h3>CineVerse</h3>
+                <p>Profil yarating va watchlist ni boshqaring.</p>
+            </div>
+            <div>
+                <h4>Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copy">© <span data-year></span> CineVerse.</p>
+    </footer>
+
+    <div class="global-search" id="globalSearch" aria-hidden="true">
+        <div class="global-search__panel glass-panel">
+            <button class="icon-btn ghost close" id="globalSearchClose" aria-label="Qidiruvni yopish">
+                <i class="fas fa-times"></i>
+            </button>
+            <p class="eyebrow">Tezkor qidiruv</p>
+            <h2>Istalgan kinoni toping</h2>
+            <p class="muted">Sarlavha, janr, kategoriya yoki rejissor bo‘yicha qidiring.</p>
+            <div class="search-input">
+                <i class="fas fa-search"></i>
+                <input type="search" id="globalSearchInput"
+                    placeholder="Masalan, Neon Chronicles, komediya, serial..." aria-label="Global kino qidiruvi">
+            </div>
+            <div class="search-tags" id="globalSearchTags"></div>
+            <ul class="search-results" id="globalSearchResults" role="listbox"></ul>
+        </div>
+    </div>
+
+    <script src="movies-data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
+

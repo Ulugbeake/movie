@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tanlangan kino haqida batafsil ma’lumot.">
+    <meta property="og:title" content="CineVerse Movie Details">
+    <meta property="og:description" content="Poster, treyler va watchlist funksiyasi.">
+    <title>CineVerse | Kino tafsilotlari</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9Q7cR9p3G9V6VQb1zlrwZ4MiXo0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body data-page="movie">
+    <header class="primary-header glass-panel">
+        <div class="brand">
+            <a href="index.html" class="logo">CineVerse</a>
+            <button class="nav-toggle" aria-label="Menyuni ochish">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="primary-nav" aria-label="Asosiy menyu">
+            <a href="index.html">Bosh sahifa</a>
+            <a href="movies.html">Kinolar</a>
+            <a href="about.html">Biz haqimizda</a>
+            <a href="contact.html">Aloqa</a>
+            <a href="register.html" class="cta-link">Ro‘yxatdan o‘tish</a>
+        </nav>
+        <div class="header-cta">
+            <button class="icon-btn" type="button" data-search-open aria-label="Kino qidirish">
+                <i class="fas fa-search"></i>
+                <span>Qidiruv</span>
+            </button>
+            <span class="watchlist-chip" aria-live="polite">Watchlist: <b data-watchlist-count>0</b></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="details-hero glass-panel" id="movieDetails" aria-live="polite">
+            <!-- JS orqali to‘ldiriladi -->
+        </section>
+
+        <section class="section glass-panel">
+            <h2>Video treyler</h2>
+            <iframe class="video-frame" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="YouTube video player" allowfullscreen loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <footer class="site-footer glass-panel">
+        <div class="footer-grid">
+            <div>
+                <h3>CineVerse</h3>
+                <p>Watchlist, filtrlar va shaxsiy tavsiyalar bilan kino tajribasi.</p>
+            </div>
+            <div>
+                <h4>Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copy">© <span data-year></span> CineVerse.</p>
+    </footer>
+
+    <div class="global-search" id="globalSearch" aria-hidden="true">
+        <div class="global-search__panel glass-panel">
+            <button class="icon-btn ghost close" id="globalSearchClose" aria-label="Qidiruvni yopish">
+                <i class="fas fa-times"></i>
+            </button>
+            <p class="eyebrow">Tezkor qidiruv</p>
+            <h2>Istalgan kinoni toping</h2>
+            <p class="muted">Sarlavha, janr, kategoriya yoki rejissor bo‘yicha qidiring.</p>
+            <div class="search-input">
+                <i class="fas fa-search"></i>
+                <input type="search" id="globalSearchInput"
+                    placeholder="Masalan, Neon Chronicles, komediya, serial..." aria-label="Global kino qidiruvi">
+            </div>
+            <div class="search-tags" id="globalSearchTags"></div>
+            <ul class="search-results" id="globalSearchResults" role="listbox"></ul>
+        </div>
+    </div>
+
+    <script src="movies-data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
+
